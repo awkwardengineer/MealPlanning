@@ -50,6 +50,30 @@ Odd/specific items in the fridge to work into upcoming meals:
 - Gochujang
 - Horseradish
 
+### Week of November 15, 2026
+
+Sun:  
+Mon: dashi beef  
+Tue:  
+Wed:  
+Thu:  
+Fri:  
+Sat:  
+
+---
+
+### Week of November 8, 2026
+
+Sat: chili mac, salad kit  
+Sun: spaghetti factory dumplings, miso, shredded cabbage  
+Mon: oyakadon, ginger broccoli  
+Tue: mushroom bourguignon, polenta, salad kit  
+Wed: alio olio, grilled chicken breast, fridge veg  
+Thu: cheeseburger soup, BLT, salad  
+Fri:  
+
+---
+
 ### Week of November 1, 2026
 
 Sat: homemade mac and cheese  
