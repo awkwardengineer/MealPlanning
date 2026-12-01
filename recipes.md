@@ -5,6 +5,22 @@
 > 
 > Stir-Fried Cabbage and Pork: Stir fry pork, then add garlic/ginger/scallions and pull aside. Stir fry cabbage (5min), add pork, then fish sauce, lime juice, cilantro, crushed red pepper. Serve with cilantro on top.
 
+## Breakfast
+
+**Cold Brew**: 30g coffee in 16oz jar, bloom w/ hot water, fill with cold, wait 24hrs.
+
+**Ice Coffee (Aeropress)**: 17g coffee, 125 ml boiling water, steep for 1 min, then press over ice.
+
+**Hot Coffee (Aeropress)**: 17g coffee, 200-220ml boiling water, steep for 1 min, then press into mug.
+
+**Eggs**: Sous Vide 145F for 1hr. If poaching, chill in fridge then boil 2 min. Onsen Tamago — 167F, 13min then ice. Hardboiled — steam 12-13 min, then ice. For prettiest fried and poached eggs, strain loose whites in strainer.
+
+**Crispy Hash Browns**: Shred, squeeze out water with a towel, then microwave 2 min, covered top and bottom with paper towel. Let dry uncovered for 5 min, then fry in pan 2min each side.
+
+**Bacon**: Start bacon on sheet pan in cold oven, set to 400F (convection or regular), approx 15-20 min.
+
+**Steel Cut Oats**: 3:1 water to oats, pressure cook on high 10 min, quick release.
+
 ## Rice Bowls
 
 **Stir-Fried Cabbage and Pork (NYTimes recipe)**: Stir fry pork, then add garlic/ginger/scallions and pull aside. Stir fry cabbage (5min), add pork, then fish sauce, lime juice, cilantro, crushed red pepper. Serve with cilantro on top.
