@@ -47,15 +47,19 @@
 
 **Ferro**: 2:1, cook 7 min on high or stove for 20, drain after, rinse cold water. (or just cook on rice setting at 1:1).
 
-**Roast potatoes**:
+**Roast potatoes**: Boil, starting in cold salted water. Vinegar for little potatoes to hold, baking soda to accelerate roughing. Season fat separately. Toss potatoes in bowl to roughen, then add fat. Roast 400F convection, toss after 20 min, keep tossing occasionally til crispy.
 
 **Mashed potatoes**:
 
-**Sweet potatoes**:
+**Sweet potatoes**: Wrap tightly in foil, cook 350.
 
-**Polenta**: 5:1, half stock half milk for best taste.
+**Mashed plantains**: Boil in salted water, drain, mash with stock.
 
-**White rice**:
+**Polenta**: 5:1 stock to corn, cook covered in oven at 350F, stir after 40min, check as needed until done. Grated parm to finish.
+
+**White rice**: Rinse, then 1:1 rice to water, press “Rice” button to pressure cook.
+
+**Brown rice**: Still 1:1, but a little more water. Soak 1hr prior to cooking.
 
 **Yellow rice**:
 
@@ -65,7 +69,19 @@
 
 ## Veg
 
-**Saag**:
+**Roast Broccoli**: Preheat the pan so it’s hot, 500F. Toss with fat, sprinkle with salt, then roast for 20min. Steam with ginger, garlic, cooking wine, and stock; completely remove from steamer and spread on tray when done to cool and stop cooking.
+
+## Meat
+
+> Salt ideally 24 hrs in advance and leave uncovered in fridge. In a pinch, 2 hrs in fridge plus a fan will do.
+
+**Steak**: Sous Vide to 130F for medium-rare.
+
+**Chicken**: Sous Vide to 140F for soft, to serve hot; 150F for firmer for cold salad. If grilling: pull breast at 155, legs at 170.
+
+**Duck Confit**: 155F for 36 hours.
+
+**Velveting**: Per pound of meat: 20 ml liquid (soy / Shaoxing / sherry), 1 large egg white, 6 g cornstarch (2 tsp), 2 g baking soda (½ tsp).
 
 ## Wok
 
