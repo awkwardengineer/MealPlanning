@@ -1,4 +1,4 @@
-# Recipes
+# Cheat Sheet Recipes
 
 > **Notes on Recipe Format**  
 > I often don't need exact recipes - I can work off simplified notes. For example, this NYTimes recipe for Stir-Fried Cabbage and Pork in Fish Sauce Butter can be summarized as:
@@ -13,7 +13,9 @@
 
 **Hot Coffee (Aeropress)**: 17g coffee, 200-220ml boiling water, steep for 1 min, then press into mug.
 
-**Eggs**: Sous Vide 145F for 1hr. If poaching, chill in fridge then boil 2 min. Onsen Tamago — 167F, 13min then ice. Hardboiled — steam 12-13 min, then ice. For prettiest fried and poached eggs, strain loose whites in strainer.
+**Eggs**: Sous Vide 145F for 1hr. If poaching, chill in fridge then boil 2 min. 
+Onsen Tamago - 167F, 13min then ice. Hardboiled - steam 12-13 min, then ice.
+For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Crispy Hash Browns**: Shred, squeeze out water with a towel, then microwave 2 min, covered top and bottom with paper towel. Let dry uncovered for 5 min, then fry in pan 2min each side.
 
@@ -53,7 +55,7 @@
 
 **Sweet potatoes**: Wrap tightly in foil, cook 350.
 
-**Mashed plantains**: Boil in salted water, drain, mash with stock.
+**Mufongo / Mashed plantains**: Boil in salted water, drain, mash with stock. Add bacon or other meat to the mash.
 
 **Polenta**: 5:1 stock to corn, cook covered in oven at 350F, stir after 40min, check as needed until done. Grated parm to finish.
 
@@ -64,8 +66,6 @@
 **Yellow rice**:
 
 **Rice pilaf**:
-
-**Mufongo**:
 
 ## Veg
 
