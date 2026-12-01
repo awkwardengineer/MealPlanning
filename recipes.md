@@ -33,7 +33,7 @@
 
 **Thai Basil Chicken/Pork**: For 1 lb meat, use 1 tbsp fish sauce, 1/2 tbsp oyster sauce, 1/2 tbsp soy sauce. Stir fry meat and add sauce, then add holy basil at the end.
 
-**Loco Moco**:
+**Loco Moco**: 1lb ground beef, sauteed onion, (mushroom), 1 cup liquid {stock, soy sauce, worcestershire, oyster}, 2 tbs cornstarch.
 
 **Oyakadon**: Combine dashi (or chicken stock), soy sauce, mirin, sake, sugar. Simmer onion slices until translucent (5-6 min), add bite-sized chicken thighs and cook through. Pour beaten eggs over, cover until just set (slightly runny). Serve over rice. Optional: green onions, mitsuba, shichimi.
 
@@ -83,6 +83,18 @@
 
 **Velveting**: Per pound of meat: 20 ml liquid (soy / Shaoxing / sherry), 1 large egg white, 6 g cornstarch (2 tsp), 2 g baking soda (½ tsp).
 
+## Dessert
+
+**Ice Cream**: 14 oz can condensed milk, 14 oz whole milk, 2/3 cup sugar, 15g tapioca.
+
+**Hot Cocoa**: 1/2 tsp corn starch, 1 tbsp sugar, 1 tbsp cocoa, 8oz milk, vanilla, salt. Make slurry, then mix and heat all.
+
+## Pickles
+
+**Pickles**: 4% salt solution.
+
+**Sauerkraut**: 2% of cabbage weight in salt.
+
 ## Wok
 
 **Beef, Chicken + {insert}**: Lighter sauce: stock + soy. Darker sauce: oyster + soy. Choice of {broccoli, snap peas, snow peas}.
@@ -111,6 +123,22 @@
 
 **Arroz con Pollo**:
 
+**Roast Chicken**: 500deg, salt & pepper.
+
+**Make your own Pizza**:
+
+**Sausage, Grapes, Onion**:
+
+**Reverse Sear Steak**: Oven below 275 deg, cook steak to 10-15 deg below target temp. Finish in pan.
+
+**Meatloaf**:
+
+**Whole Fish**:
+
+**Shabbat Chicken**:
+
+**Crustless Quiche**: 3 eggs, dairy {2 tbsp - ½ cup}, 1 tbsp mayo, bake at 350 for 30min, center should jiggle a little.
+
 ## Grill
 
 **Chicken Tikka**:
@@ -119,13 +147,25 @@
 
 **Pork Tenderloin**:
 
+## Pan
+
+**Burger**:
+
+**Pan Cooked Salmon**: Salt and uncover 1 day in fridge on paper towel (skin up), cook skin side down, 4-5 min, then flip 105 deg for med rare, 130 deg for well done.
+
+**Shrimp, Mussels**: Garlic, onion, white wine, { Old Bay }.
+
+**Garlic rice + Eggs**:
+
+**Hash**:
+
 ## Skillet
 
 **Shakshuka**:
 
-## Slow Cooker
+## Sous Vide
 
-**[Garlic Butter Chicken (NYTimes)](https://cooking.nytimes.com/recipes/1026893-slow-cooker-garlic-butter-chicken)**: 1.5-2 lbs boneless chicken thighs, 2 cans cannellini beans, 4 tbsp butter, 8 garlic cloves, ⅓ c parsley, 1 shallot, 1 lemon juiced, salt & pepper. Cook low 4 hrs. Shred chicken, stir in ½ c sour cream. Top with croutons and parsley.
+**Daddy Egg**:
 
 ## Instant Pot
 
@@ -179,6 +219,16 @@
 **Pork Belly Adobo**: 2 lbs pork belly, 10 cloves garlic, 1/4 cup soy sauce, 2 tbsp oyster sauce, 1/4 cup apple cider vinegar, 1/4 cup cane vinegar, 3 bay leaves. Brown the pork in dutch oven, add garlic, add liquid. Simmer 40-50 min. Halved cherry tomatoes to serve.
 
 **Cuban Beans**:
+
+**Chili**:
+
+**Étouffée**:
+
+**Coq au Vin / Beef Burgundy**:
+
+**Beef Stew**:
+
+**Boiled Dinner**:
 
 ## Give Up Meals
 
