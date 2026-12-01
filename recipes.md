@@ -2,7 +2,7 @@
 
 > **Notes on Recipe Format**  
 > I often don't need exact recipes - I can work off simplified notes. For example, this NYTimes recipe for Stir-Fried Cabbage and Pork in Fish Sauce Butter can be summarized as:
-> 
+>
 > Stir-Fried Cabbage and Pork: Stir fry pork, then add garlic/ginger/scallions and pull aside. Stir fry cabbage (5min), add pork, then fish sauce, lime juice, cilantro, crushed red pepper. Serve with cilantro on top.
 
 ## Breakfast
@@ -53,7 +53,7 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Mashed potatoes**:
 
-**Sweet potatoes**: Wrap tightly in foil, cook 350.
+**Sweet potatoes**: Wrap tightly in foil, cook 350, 1 hr.
 
 **Mufongo / Mashed plantains**: Boil in salted water, drain, mash with stock. Add bacon or other meat to the mash.
 
@@ -69,7 +69,9 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 ## Veg
 
-**Roast Broccoli**: Preheat the pan so it’s hot, 500F. Toss with fat, sprinkle with salt, then roast for 20min. Steam with ginger, garlic, cooking wine, and stock; completely remove from steamer and spread on tray when done to cool and stop cooking.
+**Roast Broccoli**: Preheat the pan so it’s hot, 500F. Toss with fat, sprinkle with salt, then roast for 20min. 
+
+**Steamed Broccoli:** steam with ginger, garlic, cooking wine, and stock; completely remove from steamer and spread on tray when done to cool and stop cooking.
 
 ## Meat
 
@@ -121,7 +123,7 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Green Bean Casserole**:
 
-**Arroz con Pollo**:
+**Arroz con Pollo**: Sear chicken. Add garlic, onion, sausage (if using), then tomato paste, cilantro, chipotle. Add 1 cup rice, 2 cups stock. Bake ~30min at 350. Optionally cook the chicken on a foil sheet over the arroz.
 
 **Roast Chicken**: 500deg, salt & pepper.
 
@@ -184,7 +186,6 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 **Soy + Coconut Chicken**: Dark meat, soy, coconut, 30min on high.
 
 **Black Bean Stew**: 4 chix legs, 8oz andouille, 1 med onion, 2tsp cumin, 2x 4oz can hatch chiles, 8oz dried black beans, bunch cilantro w/ twine, 1 quart stock. Cook andouille in oil, then onions, then bloom the cumin. Add all ingredients, pressure cook 40 min. Simmer 5 min while shredding chix. Cilantro, sour cream, lime to serve.
-
 
 ## Seafood
 
