@@ -39,6 +39,8 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Oyakadon**: Combine dashi (or chicken stock), soy sauce, mirin, sake, sugar. Simmer onion slices until translucent (5-6 min), add bite-sized chicken thighs and cook through. Pour beaten eggs over, cover until just set (slightly runny). Serve over rice. Optional: green onions, mitsuba, shichimi.
 
+**Gyudon**: Dashi, beef, & onion.
+
 **Pork and Peas**: Marinate 2lbs pork butt/shoulder, 1/4 cup soy sauce, 3 tbsp cider vinegar, bay leaves >1 hr. Cook 1/2 yellow onion and garlic, add pork. Sear, then cover and simmer 40min. Add 3 tbsp mushroom soup, 3 tbsp tomato paste for 3min. Add peas, then add cinnamon off heat.
 
 **Japanese Curry**:
@@ -72,6 +74,8 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 **Roast Broccoli**: Preheat the pan so it’s hot, 500F. Toss with fat, sprinkle with salt, then roast for 20min. 
 
 **Steamed Broccoli:** steam with ginger, garlic, cooking wine, and stock; completely remove from steamer and spread on tray when done to cool and stop cooking.
+
+**Green Beans**: Boil in salted water 90 sec, then shock in salted ice water, then back into boiling. Repeat for 2-3 cycles until cooked as desired.
 
 ## Meat
 
@@ -219,8 +223,6 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Pork Belly Adobo**: 2 lbs pork belly, 10 cloves garlic, 1/4 cup soy sauce, 2 tbsp oyster sauce, 1/4 cup apple cider vinegar, 1/4 cup cane vinegar, 3 bay leaves. Brown the pork in dutch oven, add garlic, add liquid. Simmer 40-50 min. Halved cherry tomatoes to serve.
 
-**Cuban Beans**:
-
 **Chili**:
 
 **Étouffée**:
@@ -230,6 +232,16 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 **Beef Stew**:
 
 **Boiled Dinner**:
+
+**Chicken Paprikash**:
+
+## Beans
+
+**Cuban Beans**:
+
+**White beans & onion**: Optional sausage.
+
+**Parmesan braised beans**:
 
 ## Give Up Meals
 
@@ -243,7 +255,8 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 **Dumplings + Edamame**  
 **Musubi**  
 **Rice + Fried Egg + { insert }**: Hot dog, spam, kimchi, bulgogi, furikake, gochujang  
-**Sloppy Joes**
+**Sloppy Joes**  
+**Tuna Mayo**
 
 ## Sandwiches
 
