@@ -13,19 +13,23 @@
 
 **Hot Coffee (Aeropress)**: 17g coffee, 200-220ml boiling water, steep for 1 min, then press into mug.
 
-**Eggs**: Sous Vide 145F for 1hr. If poaching, chill in fridge then boil 2 min. 
-Onsen Tamago - 167F, 13min then ice. Hardboiled - steam 12-13 min, then ice.
-For prettiest fried and poached eggs, strain loose whites in strainer.
+**Eggs**:
+Sous Vide 145°F for 1hr. If poaching, chill in fridge then boil 2 min.
+Onsen Tamago: 167°F, 13 min then ice.
+Hardboiled: steam 12-13 min, then ice.
+Strain loose whites for prettier fried/poached.
 
-**Crispy Hash Browns**: Shred, squeeze out water with a towel, then microwave 2 min, covered top and bottom with paper towel. Let dry uncovered for 5 min, then fry in pan 2min each side.
+**Crispy Hash Browns**: Shred, squeeze out water with a towel, then microwave 2 min, covered top and bottom with paper towel. Let dry uncovered for 5 min, then fry in pan 2min each side. Note: shredded leftover baked potato works well, too.
 
-**Bacon**: Start bacon on sheet pan in cold oven, set to 400F (convection or regular), approx 15-20 min.
+**Bacon**: Start bacon on sheet pan in cold oven, set to 400°F (convection or regular), approx 15-20 min.
 
 **Steel Cut Oats**: 3:1 water to oats, pressure cook on high 10 min, quick release.
 
 ## Rice Bowls
 
-**Stir-Fried Cabbage and Pork (NYTimes recipe)**: Stir fry pork, then add garlic/ginger/scallions and pull aside. Stir fry cabbage (5min), add pork, then fish sauce, lime juice, cilantro, crushed red pepper. Serve with cilantro on top.
+> Basic = protein + {onions, pepper, ginger, garlic} + 1 cup liquid + 1 tbsp cornstarch
+
+**Beef, Chicken + {insert}**: Lighter sauce: stock + soy. Darker sauce: oyster + soy. Choice of {broccoli, snap peas, snow peas}.
 
 **Miso Niko Pork**: Mix miso and corn starch with 1 cup chicken stock for 1 lb ground meat.
 
@@ -37,11 +41,17 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Loco Moco**: 1lb ground beef, sauteed onion, (mushroom), 1 cup liquid {stock, soy sauce, worcestershire, oyster}, 2 tbs cornstarch.
 
-**Oyakadon**: Combine dashi (or chicken stock), soy sauce, mirin, sake, sugar. Simmer onion slices until translucent (5-6 min), add bite-sized chicken thighs and cook through. Pour beaten eggs over, cover until just set (slightly runny). Serve over rice. Optional: green onions, mitsuba, shichimi.
+**Braised Eggplant**: 1 cup liquid, {stock, miso, fish sauce, oyster sauce, gochujang} + cornstarch, ground pork.
 
-**Gyudon**: Dashi, beef, & onion.
+**Cambodian**: Red peppers, onions, 1 cup chicken stock + thai curry paste.
+
+**Stir-Fried Cabbage and Pork (NYTimes recipe)**: Stir fry pork, then add garlic/ginger/scallions and pull aside. Stir fry cabbage (5min), add pork, then fish sauce, lime juice, cilantro, crushed red pepper. Serve with cilantro on top.
+
+**Oyakadon/Gyudon**: Combine dashi (or chicken stock), soy sauce, mirin, sake, sugar. Simmer onion slices until translucent (5-6 min). For oyakadon: add bite-sized chicken thighs and cook through, pour beaten eggs over, cover until just set (slightly runny). For gyudon: add beef instead, no eggs. Serve over rice. Optional: green onions, mitsuba, shichimi.
 
 **Pork and Peas**: Marinate 2lbs pork butt/shoulder, 1/4 cup soy sauce, 3 tbsp cider vinegar, bay leaves >1 hr. Cook 1/2 yellow onion and garlic, add pork. Sear, then cover and simmer 40min. Add 3 tbsp mushroom soup, 3 tbsp tomato paste for 3min. Add peas, then add cinnamon off heat.
+
+**Pork Belly Adobo**: 2 lbs pork belly, 10 cloves garlic, 1/4 cup soy sauce, 2 tbsp oyster sauce, 1/4 cup apple cider vinegar, 1/4 cup cane vinegar, 3 bay leaves. Brown the pork in dutch oven, add garlic, add liquid. Simmer 40-50 min. Halved cherry tomatoes to serve.
 
 **Japanese Curry**:
 
@@ -51,15 +61,15 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Ferro**: 2:1, cook 7 min on high or stove for 20, drain after, rinse cold water. (or just cook on rice setting at 1:1).
 
-**Roast potatoes**: Boil, starting in cold salted water. Vinegar for little potatoes to hold, baking soda to accelerate roughing. Season fat separately. Toss potatoes in bowl to roughen, then add fat. Roast 400F convection, toss after 20 min, keep tossing occasionally til crispy.
+**Roast potatoes**: Boil, starting in cold salted water. Vinegar for little potatoes to hold, baking soda to accelerate roughing. Season fat separately. Toss potatoes in bowl to roughen, then add fat. Roast 400°F convection, toss after 20 min, keep tossing occasionally til crispy.
 
-**Mashed potatoes**:
+**Mashed potatoes**: Peel, boil 15 min in salted water or until pierced by a fork, drain, mix with stock, sour cream, butter.
 
-**Sweet potatoes**: Wrap tightly in foil, cook 350, 1 hr.
+**Sweet potatoes**: Wrap tightly in foil, cook 350°F, 1 hr.
 
 **Mufongo / Mashed plantains**: Boil in salted water, drain, mash with stock. Add bacon or other meat to the mash.
 
-**Polenta**: 5:1 stock to corn, cook covered in oven at 350F, stir after 40min, check as needed until done. Grated parm to finish.
+**Polenta**: 5:1 stock to corn, cook covered in oven at 350°F, stir after 40min, check as needed until done. Grated parm to finish.
 
 **White rice**: Rinse, then 1:1 rice to water, press “Rice” button to pressure cook.
 
@@ -71,7 +81,7 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 ## Veg
 
-**Roast Broccoli**: Preheat the pan so it’s hot, 500F. Toss with fat, sprinkle with salt, then roast for 20min. 
+**Roast Broccoli**: Preheat the pan so it’s hot, 500°F. Toss with fat, sprinkle with salt, then roast for 20min. 
 
 **Steamed Broccoli:** steam with ginger, garlic, cooking wine, and stock; completely remove from steamer and spread on tray when done to cool and stop cooking.
 
@@ -81,11 +91,13 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 > Salt ideally 24 hrs in advance and leave uncovered in fridge. In a pinch, 2 hrs in fridge plus a fan will do.
 
-**Steak**: Sous Vide to 130F for medium-rare.
+**Steak**: Sous Vide to 130°F for medium-rare.
 
-**Chicken**: Sous Vide to 140F for soft, to serve hot; 150F for firmer for cold salad. If grilling: pull breast at 155, legs at 170.
+**Reverse Sear Steak**: Oven below 275°F, cook steak to 10-15°F below target temp. Finish in pan.
 
-**Duck Confit**: 155F for 36 hours.
+**Chicken**: Sous Vide to 140°F for soft, to serve hot; 150°F for firmer for cold salad. If grilling: pull breast at 155°F, legs at 170°F.
+
+**Duck Confit**: 155°F for 36 hours.
 
 **Velveting**: Per pound of meat: 20 ml liquid (soy / Shaoxing / sherry), 1 large egg white, 6 g cornstarch (2 tsp), 2 g baking soda (½ tsp).
 
@@ -103,13 +115,9 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 ## Wok
 
-**Beef, Chicken + {insert}**: Lighter sauce: stock + soy. Darker sauce: oyster + soy. Choice of {broccoli, snap peas, snow peas}.
-
 **Sweet & Sour Chicken**:
 
 **Mopo Tofu**: Brown ground pork, add doubanjiang, garlic, ginger. Add cubed firm tofu, stock, soy sauce, rice wine. Simmer, thicken with cornstarch slurry. Finish with Sichuan peppercorns and scallions.
-
-**Braised Eggplant**: 1 cup liquid, {stock, miso, fish sauce, oyster sauce, gochujang} + cornstarch, ground pork.
 
 **Fluffiest Eggs**: Teeny butter cubes + ½ tsp cornstarch per egg.
 
@@ -125,17 +133,13 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 ## Oven
 
-**Green Bean Casserole**:
+**Green Bean Casserole**: 2 cans green bean, 1 can cream of mushroom soup, 1/2 can milk, french fried onions. Bake 350 covered, sprinkle remaining french fried onions on top, bake 5 more min until crispy.
 
-**Arroz con Pollo**: Sear chicken. Add garlic, onion, sausage (if using), then tomato paste, cilantro, chipotle. Add 1 cup rice, 2 cups stock. Bake ~30min at 350. Optionally cook the chicken on a foil sheet over the arroz.
+**Arroz con Pollo**: Sear chicken. Add garlic, onion, sausage (if using), then tomato paste, cilantro, chipotle. Add 1 cup rice, 2 cups stock. Bake ~30min at 350°F. Optionally cook the chicken on a foil sheet over the arroz.
 
-**Roast Chicken**: 500deg, salt & pepper.
-
-**Make your own Pizza**:
+**Roast Chicken**: 500°F, salt & pepper.
 
 **Sausage, Grapes, Onion**:
-
-**Reverse Sear Steak**: Oven below 275 deg, cook steak to 10-15 deg below target temp. Finish in pan.
 
 **Meatloaf**:
 
@@ -143,7 +147,7 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Shabbat Chicken**:
 
-**Crustless Quiche**: 3 eggs, dairy {2 tbsp - ½ cup}, 1 tbsp mayo, bake at 350 for 30min, center should jiggle a little.
+**Crustless Quiche**: 3 eggs, dairy {2 tbsp - ½ cup}, 1 tbsp mayo, bake at 350°F for 30min, center should jiggle a little.
 
 ## Grill
 
@@ -157,7 +161,7 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Burger**:
 
-**Pan Cooked Salmon**: Salt and uncover 1 day in fridge on paper towel (skin up), cook skin side down, 4-5 min, then flip 105 deg for med rare, 130 deg for well done.
+**Pan Cooked Salmon**: Salt and uncover 1 day in fridge on paper towel (skin up), cook skin side down, 4-5 min, then flip 105°F for med rare, 130°F for well done.
 
 **Shrimp, Mussels**: Garlic, onion, white wine, { Old Bay }.
 
@@ -169,13 +173,9 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Shakshuka**:
 
-## Sous Vide
-
-**Daddy Egg**:
-
 ## Instant Pot
 
-**NYTimes Mississippi Chicken**:
+**Mississippi Roast**: 1 envelope ranch seasoning, 1 envelope au jus gravy powder, 1/4 cup pepperoncini juice + peppers, butter. 4 hrs on slow cook, pot roast or chicken.
 
 **Honey Lime Chicken**: 2 lbs chix breast, ¼ c honey, ¼ c lime juice, lime zest, 1 tbs taco spice, ¾ c salsa verde. Pressure cook 10 min, cilantro to serve.
 
@@ -183,9 +183,7 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Collards**: Choice of {bacon, ham hocks}, white vinegar, red pepper flakes. Pressure cook 30 min.
 
-**Pulled Pork**:
-
-**Pot Roast**:
+**Pulled Pork**: 2 tsp liquid smoke, lots of salt, slow cook 4 hrs+ until shreddable.
 
 **Soy + Coconut Chicken**: Dark meat, soy, coconut, 30min on high.
 
@@ -201,7 +199,9 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 ## Pasta
 
-**Alio Olio / Putanesca**:
+**Alio Olio**:
+
+**Putanesca**:
 
 **Miso butter pasta**:
 
@@ -211,17 +211,13 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Marinara Sauce**:
 
-**Cacio e Pepe**: 1-2oz microplaned parmesan per 8oz pasta, use oil/butter + starch water to emulsify.
+**Cacio e Pepe**: 1-2oz microplaned parmesan per 8oz pasta, use oil/butter + starch water to emulsify (cornstarch helps too).
 
-**Daddy Mac + Cheese**: Evaporated milk, american + other cheeses.
-
-**Pizza Beans**:
+**Daddy Mac + Cheese**: Evaporated milk mixed with 2 eggs, 1 tbsp cornstarch; American + other cheeses.
 
 ## La Crusset
 
-**Sticky Coconut Chicken and Rice**: Brown 1.5 lbs thighs in dutch oven, remove, then cook ginger/garlic. Add 1.5 cups rice, 1 bell pepper (chopped), 1/2 cup cashews, 1 can coconut milk, 1.75 cups broth, 3 scallions (greens & whites), add salt and pepper. Cover and bake at 375 deg for 25min until liquid is absorbed. Cilantro / hot sauce to serve.
-
-**Pork Belly Adobo**: 2 lbs pork belly, 10 cloves garlic, 1/4 cup soy sauce, 2 tbsp oyster sauce, 1/4 cup apple cider vinegar, 1/4 cup cane vinegar, 3 bay leaves. Brown the pork in dutch oven, add garlic, add liquid. Simmer 40-50 min. Halved cherry tomatoes to serve.
+**Sticky Coconut Chicken and Rice**: Brown 1.5 lbs thighs in dutch oven, remove, then cook ginger/garlic. Add 1.5 cups rice, 1 bell pepper (chopped), 1/2 cup cashews, 1 can coconut milk, 1.75 cups broth, 3 scallions (greens & whites), add salt and pepper. Cover and bake at 375°F for 25min until liquid is absorbed. Cilantro / hot sauce to serve.
 
 **Chili**:
 
@@ -243,6 +239,10 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 
 **Parmesan braised beans**:
 
+**Pizza Beans**:
+
+**Taco Beans**: Garlic, cumin, chili + 1 tbsp bacon fat.
+
 ## Give Up Meals
 
 **Hot dog**  
@@ -256,7 +256,8 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 **Musubi**  
 **Rice + Fried Egg + { insert }**: Hot dog, spam, kimchi, bulgogi, furikake, gochujang  
 **Sloppy Joes**  
-**Tuna Mayo**
+**Tuna Mayo**  
+**Make your own Pizza**
 
 ## Sandwiches
 
@@ -265,3 +266,8 @@ For prettiest fried and poached eggs, strain loose whites in strainer.
 ## Tacos
 
 **Korean Taco**: Gochujang pork, cilantro, lime, avocado, cole slaw, sriracha sour cream.
+
+## Sous Vide
+
+**Daddy Egg**:
+

@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sam’s Cooking Cheat Sheet</title>
+  <link rel="preload" href="https://beta.awkwardengineer.com/fonts/Gnomon-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="https://beta.awkwardengineer.com/fonts/Jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="https://beta.awkwardengineer.com/fonts/Oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="https://beta.awkwardengineer.com/fonts/Drafting-Mono-400.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face {
+      font-family: "Gnomon*";
+      src: url("https://beta.awkwardengineer.com/fonts/Gnomon-400.ttf") format("truetype");
+      font-weight: 400 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Jost";
+      src: url("https://beta.awkwardengineer.com/fonts/Jost-latin.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Oswald";
+      src: url("https://beta.awkwardengineer.com/fonts/Oswald-latin.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Drafting Mono";
+      src: url("https://beta.awkwardengineer.com/fonts/Drafting-Mono-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Drafting Mono";
+      src: url("https://beta.awkwardengineer.com/fonts/Drafting-Mono-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Digits + vulgar fractions render in Drafting Mono; everything else stays Jost */
+    @font-face {
+      font-family: "Drafting Mono Digits";
+      src: url("https://beta.awkwardengineer.com/fonts/Drafting-Mono-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0030-0039, U+00B0, U+00BC-00BE, U+2150-218B;
+    }
+
+    :root {
+      --paper: #f8f4e8;
+      --ink: #23251d;
+      --soft: #5b5c4e;
+      --olive: #4b5320;
+      --olive-dk: #3b4419;
+      --olive-tint: #e9e7cf;
+      --red: #a33327;
+      --red-dk: #8c271e;
+      --line: #c6bd9c;
+      --khaki: #d8cfae;
+
+      --gnomon: "Gnomon*", "Gnomon", sans-serif;
+      --body: "Jost", Futura, "Century Gothic", sans-serif;
+      --label: "Oswald", sans-serif;
+      --mono: "Drafting Mono", ui-monospace, monospace;
+
+      /* Ledger 11" × 17" at 96 dpi */
+      --page-w: 1056px;
+      --page-h: 1632px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--khaki);
+      color: var(--ink);
+      font-family: var(--body);
+    }
+
+    .stage {
+      min-height: 100vh;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Page: ledger width; grows with content. Fixed border marks page 1 height. */
+    .page {
+      position: relative;
+      width: var(--page-w);
+      min-height: var(--page-h);
+      background: var(--paper);
+      overflow: visible;
+      padding: 28px 32px 36px;
+      box-shadow: 0 8px 28px rgba(35, 37, 29, 0.18);
+    }
+
+    /* Fixed ledger border — content may overflow past the bottom edge */
+    .page-frame {
+      position: absolute;
+      inset: 0 auto auto 0;
+      width: var(--page-w);
+      height: var(--page-h);
+      border: 2px solid var(--olive-dk);
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    /* Dashed guide for page 2 */
+    .page-frame-2 {
+      position: absolute;
+      left: 0;
+      top: var(--page-h);
+      width: var(--page-w);
+      height: var(--page-h);
+      border: 2px dashed var(--line);
+      border-top: 1px dashed var(--soft);
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    .page-label {
+      position: absolute;
+      right: 10px;
+      top: calc(var(--page-h) - 18px);
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--soft);
+      z-index: 6;
+    }
+
+    .page-label-2 {
+      position: absolute;
+      right: 10px;
+      top: calc(var(--page-h) + 6px);
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--soft);
+      z-index: 6;
+    }
+
+    .sheet-header {
+      position: relative;
+      z-index: 1;
+      margin: 0 0 14px;
+      padding-bottom: 10px;
+      border-bottom: 4px solid var(--olive);
+    }
+
+    .sheet-kicker {
+      font-family: var(--label);
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--red-dk);
+      margin: 0 0 4px;
+    }
+
+    .sheet-title {
+      font-family: var(--gnomon);
+      font-weight: 900;
+      font-variation-settings: "TOTD" 500, "DIST" 1000;
+      font-size: 42px;
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .columns {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 0;
+    }
+
+    .col {
+      min-width: 0;
+      padding: 0 11px;
+    }
+
+    .col:first-child {
+      padding-left: 0;
+    }
+
+    .col:last-child {
+      padding-right: 0;
+    }
+
+    .col + .col {
+      border-left: 1px solid var(--line);
+    }
+
+    .section {
+      margin: 0 0 12px;
+    }
+
+    .section-title {
+      font-family: var(--label);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--red-dk);
+      margin: 0 0 6px;
+      padding-bottom: 3px;
+      border-bottom: 2px solid var(--olive-dk);
+    }
+
+    .note {
+      font-family: var(--mono);
+      font-size: 10px;
+      line-height: 1.4;
+      color: var(--soft);
+      background: var(--olive-tint);
+      border-left: 3px solid var(--olive);
+      margin: 0 0 6px;
+      padding: 5px 7px;
+    }
+
+    /* Recipe title in its own narrow column (wraps) — body to the right, like the PDF */
+    .recipe {
+      display: grid;
+      grid-template-columns: 5.75em 1fr;
+      column-gap: 10px;
+      align-items: start;
+      margin: 0;
+      padding: 5px 0;
+      border-top: 1px solid var(--line);
+      font-size: 10.5px;
+      line-height: 1.35;
+    }
+
+    .recipe:first-of-type {
+      border-top: none;
+      padding-top: 2px;
+    }
+
+    .recipe.group-end {
+      border-bottom: 2px solid var(--olive-dk);
+      padding-bottom: 7px;
+      margin-bottom: 1px;
+    }
+
+    .recipe-name {
+      font-weight: 700;
+      color: var(--ink);
+      hyphens: auto;
+      overflow-wrap: break-word;
+    }
+
+    .recipe-body {
+      font-family: "Drafting Mono Digits", var(--body);
+      font-weight: 400;
+      color: var(--soft);
+    }
+
+    .recipe-step {
+      display: block;
+    }
+
+    .recipe-step + .recipe-step {
+      margin-top: 0.4em;
+    }
+
+    .note {
+      font-family: "Drafting Mono Digits", var(--mono);
+    }
+
+    /* Name-only stubs and give-up meals share bullet styling */
+    .name-list,
+    .give-up {
+      font-family: "Drafting Mono Digits", var(--body);
+      margin: 2px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 10.5px;
+      line-height: 1.4;
+    }
+
+    .name-list li,
+    .give-up li {
+      display: grid;
+      grid-template-columns: 0.7em 1fr;
+      column-gap: 6px;
+      align-items: start;
+      padding: 1px 0;
+      font-weight: 400;
+      color: var(--ink);
+    }
+
+    .name-list li::before,
+    .give-up li::before {
+      content: "·";
+      color: var(--red);
+      font-weight: 700;
+      line-height: inherit;
+    }
+
+    @media print {
+      html, body {
+        background: white;
+      }
+
+      .stage {
+        padding: 0;
+        display: block;
+      }
+
+      .page {
+        box-shadow: none;
+        margin: 0;
+      }
+
+      .page-frame-2,
+      .page-label,
+      .page-label-2 {
+        display: none;
+      }
+
+      @page {
+        size: 11in 17in;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="page">
+      <div class="page-frame" aria-hidden="true"></div>
+      <div class="page-frame-2" aria-hidden="true"></div>
+      <header class="sheet-header">
+        <p class="sheet-kicker">Awkward Engineer</p>
+        <h1 class="sheet-title">Sam’s Cooking Cheat Sheet</h1>
+      </header>
+
+      <div class="columns">
+        <div class="col">
+  <section class="section">
+            <h2 class="section-title">Breakfast</h2>
+            <p class="recipe"><span class="recipe-name">Cold Brew</span> <span class="recipe-body">30g coffee in 16oz jar, bloom w/ hot water, fill with cold, wait 24hrs.</span></p>
+            <p class="recipe"><span class="recipe-name">Ice Coffee (Aeropress)</span> <span class="recipe-body">17g coffee, 125 ml boiling water, steep 1 min, press over ice.</span></p>
+            <p class="recipe"><span class="recipe-name">Hot Coffee (Aeropress)</span> <span class="recipe-body">17g coffee, 200–220ml boiling water, steep 1 min, press into mug.</span></p>
+            <p class="recipe"><span class="recipe-name">Eggs</span> <span class="recipe-body"><span class="recipe-step">Sous Vide 145°F for 1hr. If poaching, chill then boil 2 min.</span><span class="recipe-step">Onsen Tamago: 167°F, 13 min then ice.</span><span class="recipe-step">Hardboiled: steam 12–13 min, then ice.</span><span class="recipe-step">Strain loose whites for prettier fried/poached.</span></span></p>
+            <p class="recipe"><span class="recipe-name">Crispy Hash Browns</span> <span class="recipe-body"><span class="recipe-step">Shred, squeeze dry, microwave 2 min between paper towels. Dry uncovered 5 min, fry 2 min each side.</span><span class="recipe-step">Note: shredded leftover baked potato works well, too.</span></span></p>
+            <p class="recipe"><span class="recipe-name">Bacon</span> <span class="recipe-body">Cold oven sheet pan → 400°F, ~15–20 min.</span></p>
+            <p class="recipe"><span class="recipe-name">Steel Cut Oats</span> <span class="recipe-body">3:1 water to oats, pressure cook high 10 min, quick release.</span></p>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Rice Bowls</h2>
+            <p class="note">Basic = protein + {onions, pepper, ginger, garlic} + 1 cup liquid + 1 tbsp cornstarch</p>
+            <p class="recipe"><span class="recipe-name">Beef, Chicken + {insert}</span> <span class="recipe-body">Lighter: stock + soy. Darker: oyster + soy. {broccoli, snap peas, snow peas}.</span></p>
+            <p class="recipe"><span class="recipe-name">Miso Niko Pork</span> <span class="recipe-body">Miso + cornstarch with 1 cup chicken stock per 1 lb ground meat.</span></p>
+            <p class="recipe"><span class="recipe-name">Thai Basil Chicken/Pork</span> <span class="recipe-body">Per 1 lb: 1 tbsp fish sauce, ½ tbsp oyster, ½ tbsp soy. Stir fry meat + sauce, holy basil at end.</span></p>
+            <p class="recipe"><span class="recipe-name">Loco Moco</span> <span class="recipe-body">1 lb ground beef, sautéed onion (mushroom), 1 cup liquid {stock, soy, worcestershire, oyster}, 2 tbsp cornstarch.</span></p>
+            <p class="recipe"><span class="recipe-name">Braised Eggplant</span> <span class="recipe-body">1 cup liquid {stock, miso, fish sauce, oyster, gochujang} + cornstarch, ground pork.</span></p>
+            <p class="recipe group-end"><span class="recipe-name">Cambodian</span> <span class="recipe-body">Red peppers, onions, 1 cup chicken stock + thai curry paste.</span></p>
+            <p class="recipe"><span class="recipe-name">Stir-Fried Cabbage and Pork</span> <span class="recipe-body">Stir fry pork, then garlic/ginger/scallions aside. Stir fry cabbage 5 min, add pork, fish sauce, lime, cilantro, crushed red pepper.</span></p>
+            <p class="recipe"><span class="recipe-name">Oyakadon/Gyudon</span> <span class="recipe-body">Dashi/stock, soy, mirin, sake, sugar. Simmer onion 5–6 min. Chicken + eggs for oyakadon; beef for gyudon. Cover until just set.</span></p>
+            <p class="recipe"><span class="recipe-name">Pork and Peas</span> <span class="recipe-body">Marinate 2 lb pork, ¼ c soy, 3 tbsp cider vinegar, bay &gt;1 hr. Onion + garlic, sear, simmer 40 min. Mushroom soup + tomato paste 3 min, peas, cinnamon off heat.</span></p>
+            <p class="recipe"><span class="recipe-name">Pork Belly Adobo</span> <span class="recipe-body">2 lb belly, 10 garlic, ¼ c soy, 2 tbsp oyster, ¼ c ACV, ¼ c cane vinegar, 3 bay. Brown, simmer 40–50 min. Cherry tomatoes.</span></p>
+            <ul class="name-list">
+              <li>Bibimbap</li>
+              <li>Japanese Curry</li>
+              <li>Thai Curry</li>
+            </ul>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Wok</h2>
+            <ul class="name-list">
+              <li>Sweet &amp; Sour Chicken</li>
+              <li>Mopo Tofu</li>
+              <li>Green Beans w/ Pork</li>
+              <li>Stir Fried Rice</li>
+            </ul>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Dessert</h2>
+            <p class="recipe"><span class="recipe-name">Ice Cream</span> <span class="recipe-body">14 oz condensed milk, 14 oz whole milk, ⅔ cup sugar, 15g tapioca.</span></p>
+            <p class="recipe"><span class="recipe-name">Hot Cocoa</span> <span class="recipe-body">½ tsp cornstarch, 1 tbsp sugar, 1 tbsp cocoa, 8oz milk, vanilla, salt. Slurry, then heat all.</span></p>
+          </section>
+        </div>
+
+        <div class="col">
+  <section class="section">
+            <h2 class="section-title">Oven</h2>
+            <p class="recipe"><span class="recipe-name">Green Bean Casserole</span> <span class="recipe-body">2 cans green bean, 1 can cream of mushroom soup, ½ can milk, french fried onions. Bake 350°F covered, sprinkle remaining onions on top, bake 5 more min until crispy.</span></p>
+            <p class="recipe"><span class="recipe-name">Arroz con Pollo</span> <span class="recipe-body">Sear chicken. Garlic, onion, sausage (optional), tomato paste, cilantro, chipotle. 1 cup rice, 2 cups stock. Bake ~30 min at 350°F. Optional: chicken on foil sheet over the arroz.</span></p>
+            <p class="recipe"><span class="recipe-name">Roast Chicken</span> <span class="recipe-body">500°F, salt &amp; pepper.</span></p>
+            <p class="recipe"><span class="recipe-name">Crustless Quiche</span> <span class="recipe-body">3 eggs, dairy {2 tbsp–½ cup}, 1 tbsp mayo, 350°F for 30 min, center should jiggle.</span></p>
+            <ul class="name-list">
+              <li>Sausage, Grapes, Onion</li>
+              <li>Meatloaf</li>
+              <li>Whole Fish</li>
+              <li>Shabbat Chicken</li>
+            </ul>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Pan</h2>
+            <p class="recipe"><span class="recipe-name">Pan Cooked Salmon</span> <span class="recipe-body">Salt uncovered 1 day on paper towel (skin up). Skin side down 4–5 min, flip; 105°F med rare, 130°F well done.</span></p>
+            <p class="recipe"><span class="recipe-name">Shrimp, Mussels</span> <span class="recipe-body">Garlic, onion, white wine, {Old Bay}.</span></p>
+            <ul class="name-list">
+              <li>Burger</li>
+              <li>Garlic rice + Eggs</li>
+              <li>Hash</li>
+            </ul>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Instant Pot</h2>
+            <p class="recipe"><span class="recipe-name">Mississippi Roast</span> <span class="recipe-body">1 envelope ranch seasoning, 1 envelope au jus gravy powder, ¼ cup pepperoncini juice + peppers, butter. 4 hrs on slow cook, pot roast or chicken.</span></p>
+            <p class="recipe"><span class="recipe-name">Honey Lime Chicken</span> <span class="recipe-body">2 lb breast, ¼ c honey, ¼ c lime + zest, 1 tbsp taco spice, ¾ c salsa verde. Pressure 10 min, cilantro.</span></p>
+            <p class="recipe"><span class="recipe-name">Columbian Chicken Stew</span> <span class="recipe-body">4 legs, 4 yukons, 4 tomatoes, 1 onion, 2 bay, S&amp;P. Raw in pot, pressure 25 min.</span></p>
+            <p class="recipe"><span class="recipe-name">Collards</span> <span class="recipe-body">{bacon, ham hocks}, white vinegar, red pepper flakes. Pressure 30 min.</span></p>
+            <p class="recipe"><span class="recipe-name">Pulled Pork</span> <span class="recipe-body">2 tsp liquid smoke, lots of salt, slow cook 4 hrs+ until shreddable.</span></p>
+            <p class="recipe"><span class="recipe-name">Soy + Coconut Chicken</span> <span class="recipe-body">Dark meat, soy, coconut, 30 min high.</span></p>
+            <p class="recipe"><span class="recipe-name">Black Bean Stew</span> <span class="recipe-body">4 legs, 8oz andouille, onion, 2 tsp cumin, 2×4oz hatch chiles, 8oz dried black beans, cilantro bundle, 1 qt stock. Bloom cumin, pressure 40 min. Shred + simmer 5. Cilantro, sour cream, lime.</span></p>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Pasta</h2>
+            <p class="recipe"><span class="recipe-name">Lemon Basil</span> <span class="recipe-body">{Crème fraîche, ricotta}, lemon zest, basil.</span></p>
+            <p class="recipe"><span class="recipe-name">Cacio e Pepe</span> <span class="recipe-body">1–2oz microplaned parm per 8oz pasta; oil/butter + starch water to emulsify (cornstarch helps too).</span></p>
+            <p class="recipe"><span class="recipe-name">Daddy Mac + Cheese</span> <span class="recipe-body">Evaporated milk mixed with 2 eggs, 1 tbsp cornstarch; American + other cheeses.</span></p>
+            <ul class="name-list">
+              <li>Alio Olio</li>
+              <li>Putanesca</li>
+              <li>Miso butter pasta</li>
+              <li>Caciatore</li>
+              <li>Marinara Sauce</li>
+            </ul>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">La Crusset</h2>
+            <p class="recipe"><span class="recipe-name">Sticky Coconut Chicken and Rice</span> <span class="recipe-body">Brown 1.5 lb thighs, remove; ginger/garlic. 1.5 c rice, bell pepper, ½ c cashews, coconut milk, 1.75 c broth, 3 scallions. Bake covered 375°F 25 min. Cilantro / hot sauce.</span></p>
+            <ul class="name-list">
+              <li>Chili</li>
+              <li>Étouffée</li>
+              <li>Coq au Vin / Beef Burgundy</li>
+              <li>Beef Stew</li>
+              <li>Boiled Dinner</li>
+              <li>Chicken Paprikash</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="col">
+  <section class="section">
+            <h2 class="section-title">Veg</h2>
+            <p class="recipe"><span class="recipe-name">Roast Broccoli</span> <span class="recipe-body">Hot pan 500°F. Toss with fat, salt, roast 20 min.</span></p>
+            <p class="recipe"><span class="recipe-name">Steamed Broccoli</span> <span class="recipe-body">Ginger, garlic, cooking wine, stock; remove from steamer and spread on tray to stop cooking.</span></p>
+            <p class="recipe"><span class="recipe-name">Green Beans</span> <span class="recipe-body">Boil salted 90 sec → salted ice → back to boil. 2–3 cycles until done.</span></p>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Meat</h2>
+            <p class="note">Salt ideally 24 hrs ahead, uncovered in fridge. In a pinch: 2 hrs + fan.</p>
+            <p class="recipe"><span class="recipe-name">Steak</span> <span class="recipe-body">Sous Vide 130°F medium-rare.</span></p>
+            <p class="recipe"><span class="recipe-name">Reverse Sear Steak</span> <span class="recipe-body">Oven below 275°F, to 10–15°F below target. Finish in pan.</span></p>
+            <p class="recipe"><span class="recipe-name">Chicken</span> <span class="recipe-body">Sous Vide 140°F soft/hot; 150°F firmer for cold salad. Grill: breast 155°F, legs 170°F.</span></p>
+            <p class="recipe"><span class="recipe-name">Duck Confit</span> <span class="recipe-body">155°F for 36 hours.</span></p>
+            <p class="recipe"><span class="recipe-name">Velveting</span> <span class="recipe-body">Per lb: 20 ml liquid (soy/Shaoxing/sherry), 1 egg white, 6 g cornstarch, 2 g baking soda.</span></p>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Starches / Carbs</h2>
+            <p class="recipe"><span class="recipe-name">Ferro</span> <span class="recipe-body">2:1, cook 7 min high or stove 20, drain, rinse cold. (Or rice setting 1:1.)</span></p>
+            <p class="recipe"><span class="recipe-name">Roast potatoes</span> <span class="recipe-body">Boil cold salted water. Vinegar for little potatoes, baking soda to roughen. Season fat separately, toss to roughen, add fat. 400°F convection, toss after 20 min until crispy.</span></p>
+            <p class="recipe"><span class="recipe-name">Mashed potatoes</span> <span class="recipe-body">Peel, boil 15 min in salted water or until pierced by a fork, drain, mix with stock, sour cream, butter.</span></p>
+            <p class="recipe"><span class="recipe-name">Sweet potatoes</span> <span class="recipe-body">Wrap tightly in foil, cook 350°F, 1 hr.</span></p>
+            <p class="recipe"><span class="recipe-name">Mufongo / Mashed plantains</span> <span class="recipe-body">Boil salted water, drain, mash with stock. Add bacon or other meat.</span></p>
+            <p class="recipe"><span class="recipe-name">Polenta</span> <span class="recipe-body">5:1 stock to corn, covered oven 350°F, stir after 40 min until done. Grated parm to finish.</span></p>
+            <p class="recipe"><span class="recipe-name">White rice</span> <span class="recipe-body">Rinse, 1:1, “Rice” button.</span></p>
+            <p class="recipe"><span class="recipe-name">Brown rice</span> <span class="recipe-body">Still 1:1, a little more water. Soak 1 hr prior.</span></p>
+            <ul class="name-list">
+              <li>Yellow rice</li>
+              <li>Rice pilaf</li>
+            </ul>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Beans</h2>
+            <p class="recipe"><span class="recipe-name">White beans &amp; onion</span> <span class="recipe-body">Optional sausage.</span></p>
+            <p class="recipe"><span class="recipe-name">Taco Beans</span> <span class="recipe-body">Garlic, cumin, chili + 1 tbsp bacon fat.</span></p>
+            <ul class="name-list">
+              <li>Cuban Beans</li>
+              <li>Parmesan braised beans</li>
+              <li>Pizza Beans</li>
+            </ul>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Give Up Meals</h2>
+            <ul class="give-up">
+              <li>Hot dog</li>
+              <li>Nuggets</li>
+              <li>Egg + Cheese Quesadilla</li>
+              <li>Ramen</li>
+              <li>Box Mac</li>
+              <li>Ravioli</li>
+              <li>Tortellini</li>
+              <li>Dumplings + Edamame</li>
+              <li>Musubi</li>
+              <li>Rice + Fried Egg + {hot dog, spam, kimchi, bulgogi, furikake, gochujang}</li>
+              <li>Sloppy Joes</li>
+              <li>Tuna Mayo</li>
+              <li>Make your own Pizza</li>
+            </ul>
+          </section>
+
+  <section class="section">
+            <h2 class="section-title">Pickles</h2>
+            <p class="recipe"><span class="recipe-name">Pickles</span> <span class="recipe-body">4% salt solution.</span></p>
+            <p class="recipe"><span class="recipe-name">Sauerkraut</span> <span class="recipe-body">2% of cabbage weight in salt.</span></p>
+          </section>
+        </div>
+
+      </div>
+
+      <div class="page-label">↓ page 1 bottom (11″ × 17″ ledger)</div>
+      <div class="page-label-2">page 2</div>
+    </div>
+  </div>
+</body>
+</html>
