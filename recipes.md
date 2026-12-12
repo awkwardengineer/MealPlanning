@@ -14,9 +14,10 @@
 **Hot Coffee (Aeropress)**: 17g coffee, 200-220ml boiling water, steep for 1 min, then press into mug.
 
 **Eggs**:
-Sous Vide 145°F for 1hr. If poaching, chill in fridge then boil 2 min.
-Onsen Tamago: 167°F, 13 min then ice.
-Hardboiled: steam 12-13 min, then ice.
+**Sous Vide** 145°F for 1hr. If poaching, chill in fridge then boil 2 min.
+**Onsen Tamago**: 167°F, 13 min then ice.
+**Hardboiled**: steam 12-13 min, then ice.
+**Oeufs cocotte**: cream, herbs, optional mushroom in ramekin, steam in closed pan, 4 min.
 Strain loose whites for prettier fried/poached.
 
 **Crispy Hash Browns**: Shred, squeeze out water with a towel, then microwave 2 min, covered top and bottom with paper towel. Let dry uncovered for 5 min, then fry in pan 2min each side. Note: shredded leftover baked potato works well, too.
@@ -25,7 +26,7 @@ Strain loose whites for prettier fried/poached.
 
 **Steel Cut Oats**: 3:1 water to oats, pressure cook on high 10 min, quick release.
 
-## Rice Bowls
+## Rice 'n' Stuff
 
 > Basic = protein + {onions, pepper, ginger, garlic} + 1 cup liquid + 1 tbsp cornstarch
 
@@ -42,6 +43,8 @@ Strain loose whites for prettier fried/poached.
 **Loco Moco**: 1lb ground beef, sauteed onion, (mushroom), 1 cup liquid {stock, soy sauce, worcestershire, oyster}, 2 tbs cornstarch.
 
 **Braised Eggplant**: 1 cup liquid, {stock, miso, fish sauce, oyster sauce, gochujang} + cornstarch, ground pork.
+
+**Sweet & Sour Chicken**: Pineapple juice, ketchup, onions, peppers, ginger.
 
 **Cambodian**: Red peppers, onions, 1 cup chicken stock + thai curry paste.
 
@@ -87,6 +90,8 @@ Strain loose whites for prettier fried/poached.
 
 **Green Beans**: Boil in salted water 90 sec, then shock in salted ice water, then back into boiling. Repeat for 2-3 cycles until cooked as desired.
 
+**Legume**:
+
 ## Meat
 
 > Salt ideally 24 hrs in advance and leave uncovered in fridge. In a pinch, 2 hrs in fridge plus a fan will do.
@@ -115,8 +120,6 @@ Strain loose whites for prettier fried/poached.
 
 ## Wok
 
-**Sweet & Sour Chicken**:
-
 **Mopo Tofu**: Brown ground pork, add doubanjiang, garlic, ginger. Add cubed firm tofu, stock, soy sauce, rice wine. Simmer, thicken with cornstarch slurry. Finish with Sichuan peppercorns and scallions.
 
 **Fluffiest Eggs**: Teeny butter cubes + ½ tsp cornstarch per egg.
@@ -135,8 +138,6 @@ Strain loose whites for prettier fried/poached.
 
 **Green Bean Casserole**: 2 cans green bean, 1 can cream of mushroom soup, 1/2 can milk, french fried onions. Bake 350 covered, sprinkle remaining french fried onions on top, bake 5 more min until crispy.
 
-**Arroz con Pollo**: Sear chicken. Add garlic, onion, sausage (if using), then tomato paste, cilantro, chipotle. Add 1 cup rice, 2 cups stock. Bake ~30min at 350°F. Optionally cook the chicken on a foil sheet over the arroz.
-
 **Roast Chicken**: 500°F, salt & pepper.
 
 **Sausage, Grapes, Onion**:
@@ -146,6 +147,8 @@ Strain loose whites for prettier fried/poached.
 **Whole Fish**:
 
 **Shabbat Chicken**:
+
+**Fire Chicken**:
 
 **Crustless Quiche**: 3 eggs, dairy {2 tbsp - ½ cup}, 1 tbsp mayo, bake at 350°F for 30min, center should jiggle a little.
 
@@ -217,6 +220,8 @@ Strain loose whites for prettier fried/poached.
 
 ## La Crusset
 
+**Arroz con Pollo**: Sear chicken. Add garlic, onion, sausage (if using), then tomato paste, cilantro, chipotle. Add 1 cup rice, 2 cups stock. Bake ~30min at 350°F. Optionally cook the chicken on a foil sheet over the arroz.
+
 **Sticky Coconut Chicken and Rice**: Brown 1.5 lbs thighs in dutch oven, remove, then cook ginger/garlic. Add 1.5 cups rice, 1 bell pepper (chopped), 1/2 cup cashews, 1 can coconut milk, 1.75 cups broth, 3 scallions (greens & whites), add salt and pepper. Cover and bake at 375°F for 25min until liquid is absorbed. Cilantro / hot sauce to serve.
 
 **Chili**:
@@ -256,7 +261,9 @@ Strain loose whites for prettier fried/poached.
 **Musubi**  
 **Rice + Fried Egg + { insert }**: Hot dog, spam, kimchi, bulgogi, furikake, gochujang  
 **Sloppy Joes**  
-**Tuna Mayo**  
+**Tuna Mayo** - tuna, mayo, soy sauce, sesame oil  
+
+
 **Make your own Pizza**
 
 ## Sandwiches
